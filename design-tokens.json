@@ -1,0 +1,81 @@
+{
+  "$description": "Design tokens extracted from Figma variables in 'Claude Code Workshop (3 Jul 2026)'. Sampled across 20+ screens (splash, onboarding, login, signup, home, menu-list, menu-detail, search-filters, cart, checkout, payment, order-confirmation, order-tracking, order-history, rating-review, profile, addresses, favorites, notifications, settings) to capture the full token set actually bound in the file.",
+  "color": {
+    "background": {
+      "default": { "$value": "#fffbf5", "$type": "color", "$description": "App/page background" },
+      "surface": { "$value": "#ffffff", "$type": "color", "$description": "Cards, inputs, sheets" }
+    },
+    "text": {
+      "primary": { "$value": "#2c1810", "$type": "color" },
+      "secondary": { "$value": "#6b5e59", "$type": "color" },
+      "placeholder": { "$value": "#a89b96", "$type": "color" },
+      "on-primary": { "$value": "#ffffff", "$type": "color", "$description": "Text on dark/filled surfaces" },
+      "link": { "$value": "#e2725b", "$type": "color", "$description": "Same value as brand/accent" }
+    },
+    "brand": {
+      "accent": { "$value": "#e2725b", "$type": "color" }
+    },
+    "interactive": {
+      "primary": { "$value": "#2c1810", "$type": "color", "$description": "Primary buttons, active chip/filter fill" }
+    },
+    "border": {
+      "strong": { "$value": "#d2b48c", "$type": "color" }
+    },
+    "loyalty": {
+      "gold": { "$value": "#d2b48c", "$type": "color", "$description": "Same value as border/strong" }
+    },
+    "status": {
+      "error": { "$value": "#ef4444", "$type": "color" }
+    }
+  },
+  "spacing": {
+    "1": { "$value": "4px", "$type": "dimension" },
+    "2": { "$value": "8px", "$type": "dimension" },
+    "3": { "$value": "12px", "$type": "dimension" },
+    "4": { "$value": "16px", "$type": "dimension" },
+    "5": { "$value": "20px", "$type": "dimension" },
+    "6": { "$value": "24px", "$type": "dimension" },
+    "8": { "$value": "32px", "$type": "dimension" },
+    "10": { "$value": "40px", "$type": "dimension" },
+    "12": { "$value": "48px", "$type": "dimension" },
+    "16": { "$value": "64px", "$type": "dimension" },
+    "20": { "$value": "80px", "$type": "dimension" }
+  },
+  "radius": {
+    "sm": { "$value": "4px", "$type": "dimension" },
+    "md": { "$value": "8px", "$type": "dimension" },
+    "lg": { "$value": "12px", "$type": "dimension" },
+    "xl": { "$value": "16px", "$type": "dimension" },
+    "2xl": { "$value": "24px", "$type": "dimension" },
+    "full": { "$value": "9999px", "$type": "dimension" }
+  },
+  "typography": {
+    "$description": "Inferred from text node font-family/weight usage across screens. Not bound Figma Variables (Figma has no typography variable type) — captured here as design-system tokens for completeness.",
+    "font": {
+      "body": { "$value": "'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif", "$type": "fontFamily" },
+      "heading": { "$value": "'Bricolage Grotesque', 'Geist', -apple-system, BlinkMacSystemFont, sans-serif", "$type": "fontFamily" }
+    },
+    "weight": {
+      "regular": { "$value": "400", "$type": "fontWeight" },
+      "medium": { "$value": "500", "$type": "fontWeight" },
+      "semibold": { "$value": "600", "$type": "fontWeight" },
+      "bold": { "$value": "700", "$type": "fontWeight" }
+    },
+    "size": {
+      "xs": { "$value": "12px", "$type": "dimension" },
+      "sm": { "$value": "13px", "$type": "dimension" },
+      "base": { "$value": "14px", "$type": "dimension" },
+      "md": { "$value": "15px", "$type": "dimension" },
+      "lg": { "$value": "16px", "$type": "dimension" },
+      "xl": { "$value": "18px", "$type": "dimension" }
+    }
+  },
+  "shadow": {
+    "$description": "Effect style observed on card surfaces (e.g. product cards). Not a bound Variable.",
+    "sm": { "$value": "0px 4px 6px rgba(0, 0, 0, 0.04)", "$type": "shadow" }
+  },
+  "$unbound-literals": {
+    "$description": "Hardcoded hex values found directly on layers (not linked to any Figma Variable). Flagged here since they recur often enough to be candidate tokens the design system is currently missing.",
+    "border-subtle": { "$value": "#e5ded9", "$description": "Used for default/inactive chip and card borders, and the sort-track background — never bound to a variable in the file." }
+  }
+}

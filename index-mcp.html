@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee App - Search (Figma)</title>
+<link rel="stylesheet" href="style-mcp.css">
+</head>
+<body>
+
+<div class="search-filters">
+
+  <!-- status-bar -->
+  <div class="status-bar">
+    <p class="time">9:41</p>
+    <div class="status-icons">
+      <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><rect x="0" y="7" width="3" height="5" rx="0.5" fill="#2c1810"/><rect x="5" y="5" width="3" height="7" rx="0.5" fill="#2c1810"/><rect x="10" y="3" width="3" height="9" rx="0.5" fill="#2c1810"/><rect x="15" y="0" width="3" height="12" rx="0.5" fill="#2c1810"/></svg>
+      <svg width="17" height="12" viewBox="0 0 17 12" fill="none"><path d="M8.5 10.5C9.3 10.5 10 9.8 10 9C10 8.2 9.3 7.5 8.5 7.5C7.7 7.5 7 8.2 7 9C7 9.8 7.7 10.5 8.5 10.5Z" fill="#2c1810"/><path d="M5.5 6.5C6.3 5.7 7.3 5.3 8.5 5.3C9.7 5.3 10.7 5.7 11.5 6.5" stroke="#2c1810" stroke-width="1.3" stroke-linecap="round"/><path d="M2.5 3.7C4.2 2 6.3 1 8.5 1C10.7 1 12.8 2 14.5 3.7" stroke="#2c1810" stroke-width="1.3" stroke-linecap="round"/></svg>
+      <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="2.5" stroke="#2c1810"/><rect x="2" y="2" width="18" height="8" rx="1.5" fill="#2c1810"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.7" fill="#2c1810"/></svg>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <!-- search-bar -->
+    <div class="search-wrap">
+      <div class="search-bar">
+        <svg class="icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="9" cy="9" r="7" stroke="#2c1810" stroke-width="1.8"/>
+        </svg>
+        <div class="search-text-frame">
+          <p class="search-text">Caramel</p>
+          <div class="search-cursor"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Popular Searches -->
+    <div class="section">
+      <p class="section-title">Popular Searches</p>
+      <div class="chip-wrap">
+        <span class="chip">Iced Latte</span>
+        <span class="chip">Flat White</span>
+        <span class="chip">Croissant</span>
+        <span class="chip">Cold Brew</span>
+        <span class="chip">Matcha</span>
+      </div>
+    </div>
+
+    <!-- Filter by -->
+    <div class="section filter-section">
+      <p class="section-title">Filter by</p>
+      <div class="filter-row">
+        <span class="filter-chip active">Espresso</span>
+        <span class="filter-chip">Cold Brew</span>
+        <span class="filter-chip">Matcha</span>
+        <span class="filter-chip">Pastry</span>
+      </div>
+      <div class="filter-row">
+        <span class="filter-chip range">RM 0–5</span>
+        <span class="filter-chip range">RM 5–10</span>
+        <span class="filter-chip range">RM 10+</span>
+        <span class="filter-chip range">4★+</span>
+      </div>
+    </div>
+
+    <!-- Sort by -->
+    <div class="section">
+      <p class="section-title">Sort by</p>
+      <div class="sort-track">
+        <div class="sort-option active">Relevance</div>
+        <div class="sort-option">Price</div>
+        <div class="sort-option">Rating</div>
+      </div>
+    </div>
+
+    <!-- Product list -->
+    <div class="section product-list">
+      <div class="product-card">
+        <img class="product-image" src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=200&h=200&fit=crop" alt="Salted Caramel Cold Brew">
+        <div class="product-info">
+          <p class="product-category">Coffee</p>
+          <p class="product-name">Salted Caramel...</p>
+          <div class="product-meta">
+            <p class="product-price">RM 5.50</p>
+            <div class="product-rating">
+              <svg viewBox="0 0 12 12" fill="#2c1810" xmlns="http://www.w3.org/2000/svg"><path d="M6 0.5l1.545 3.13 3.455.502-2.5 2.437.59 3.44L6 8.4 2.91 10.01l.59-3.44L1 4.132l3.455-.502L6 0.5z"/></svg>
+              <span>4.9</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img class="product-image" src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=200&h=200&fit=crop" alt="Salted Caramel Cold Brew">
+        <div class="product-info">
+          <p class="product-category">Coffee</p>
+          <p class="product-name">Salted Caramel...</p>
+          <div class="product-meta">
+            <p class="product-price">RM 5.50</p>
+            <div class="product-rating">
+              <svg viewBox="0 0 12 12" fill="#2c1810" xmlns="http://www.w3.org/2000/svg"><path d="M6 0.5l1.545 3.13 3.455.502-2.5 2.437.59 3.44L6 8.4 2.91 10.01l.59-3.44L1 4.132l3.455-.502L6 0.5z"/></svg>
+              <span>4.9</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img class="product-image" src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=200&h=200&fit=crop" alt="Salted Caramel Cold Brew">
+        <div class="product-info">
+          <p class="product-category">Coffee</p>
+          <p class="product-name">Salted Caramel...</p>
+          <div class="product-meta">
+            <p class="product-price">RM 5.50</p>
+            <div class="product-rating">
+              <svg viewBox="0 0 12 12" fill="#2c1810" xmlns="http://www.w3.org/2000/svg"><path d="M6 0.5l1.545 3.13 3.455.502-2.5 2.437.59 3.44L6 8.4 2.91 10.01l.59-3.44L1 4.132l3.455-.502L6 0.5z"/></svg>
+              <span>4.9</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- tab-bar -->
+  <div class="tab-bar">
+    <div class="tab-bar-row">
+      <div class="tab-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>
+      </div>
+      <div class="tab-item active">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/></svg>
+        <span class="tab-dot"></span>
+      </div>
+      <div class="tab-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h13a3 3 0 0 1 0 6h-1"/><path d="M4 8v8a3 3 0 0 0 3 3h5a3 3 0 0 0 3-3v-8"/><path d="M8 2v2M12 2v2"/></svg>
+      </div>
+      <div class="tab-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="12" rx="9" ry="6"/></svg>
+      </div>
+    </div>
+    <div class="home-indicator-container">
+      <div class="home-indicator"></div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
